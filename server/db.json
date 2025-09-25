@@ -1,0 +1,22 @@
+{
+  "students": [
+    {
+      "name": "dd",
+      "age": 0,
+      "grade": "dđ",
+      "id": 4
+    },
+    {
+      "name": "Ton Ton",
+      "age": 20,
+      "grade": "kk",
+      "id": 5
+    },
+    {
+      "name": "Duong",
+      "age": 21,
+      "grade": "DA",
+      "id": 7
+    }
+  ]
+}
